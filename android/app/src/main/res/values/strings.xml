@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Guia a pie</string>
+    <string name="title_activity_main">Guia a pie</string>
+    <string name="package_name">com.guiaapie.app</string>
+    <string name="custom_url_scheme">com.guiaapie.app</string>
+</resources>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>NOVA - Guía a pie</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <video id="cam" playsinline muted autoplay></video>
+  <div id="estado">Iniciando…</div>
+  <div id="instr">NOVA</div>
+</header>
+<div id="mapa" role="img" aria-label="Mapa de la ruta"></div>
+<div class="fila">
+  <button id="repetir">Repetir</button>
+  <button id="cancelar">Cancelar ruta</button>
+  <button id="vision">Visión: sí</button>
+</div>
+<details>
+  <summary>Ajustes (para quien ayuda a configurar)</summary>
+  <label for="groq">Clave de Groq (opcional, hace al asistente más inteligente)</label>
+  <input id="groq" type="password" autocomplete="off" placeholder="gsk_...">
+  <button id="vincular" class="sec">Vincular botón extra (D1 Mini, opcional)</button>
+  <p id="botonEstado">Botón: sin vincular</p>
+</details>
+<button id="hablar">Toca para hablar</button>
+<script src="app.js"></script>
+</body>
+</html>
